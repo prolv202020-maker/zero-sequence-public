@@ -2,12 +2,12 @@
   "schema": "zs-public-traffic-v1",
   "site": "zero-sequence-public",
   "status": "verified",
-  "updatedAt": "2026-12-10T04:14:10.511Z",
+  "updatedAt": "2026-12-11T00:15:48.147Z",
   "metrics": {
     "unit": "page_views",
     "todayPageViews": 0,
     "sevenDayPageViews": 0,
-    "thirtyDayPageViews": 90
+    "thirtyDayPageViews": 70
   },
   "metadata": {
     "timeZone": "Asia/Kuala_Lumpur",
